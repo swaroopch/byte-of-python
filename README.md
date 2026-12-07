@@ -278,6 +278,12 @@ Please note:
 
 You can read it online at {{ book.officialUrl }}
 
+Try the [while-loop guessing exercise](./control_flow.md#the-while-statement).
+
+Run it now, within your browser:
+
+[![Run now on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/swaroopch/byte-of-python?entrypoint=programs/while.py)
+
 ## Buy The Book
 
 A printed hardcopy of the book can be purchased at {{ book.buyBookUrl }} for your offline reading pleasure, and to support the continued development and improvement of this book.
